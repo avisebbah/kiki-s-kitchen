@@ -1,0 +1,39 @@
+Image Filename to URL Mapping:
+
+חומוס.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/MUmhPysmxOmTIffv.jpg
+חצילבלאדימטוגן.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/FJAuLXcVjKOaoqHA.jpg
+טחינה.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/gEJBzSUmciGcTHZH.jpg
+כרובלבןקצוץ.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/fRFXGbAOpNcPMRCq.jpg
+כרובסגולבמיונז.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/DufHFkQojUtEULDi.jpg
+סלטביצים.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/QoVEHTpXJwqgkCIS.jpg
+סלטגזרמבושל.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/VCnwzKyqpxiGrOlA.jpg
+סלטסלקטרי.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/wPUvHwZONWYRtriV.jpg
+סלטסלקמבושל.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/UQhdtFykcGgktJjK.jpg
+סלטעגבניותחריף.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/xCSsskOqjezaUYNf.jpg
+סלטעשביתיבולעםרימון.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/cvrUPqDIaMRimskf.jpg
+סלטפלפלאדוםעלהאש.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/xMTiOJpcnBikOAay.jpg
+סלטפלפלחריףירוק.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/FIpyAdwvsHNbiCUf.jpg
+סלטתפו״אבמיונז.jpg -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/DHzmYtThaLRJtOnp.jpg
+חצילבלאדיבמיונז.png -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/RrOJtbUwTgAbeOJZ.png
+כרובלבןוגזרבמיונז.png -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/TRHtgTXQrMFATKlB.png
+סלטישראליקלאסי.png -> https://files.manuscdn.com/user_upload_by_module/session_file/310519663153209062/KXTpqWTTxfaheVoD.png
+
+Salad Name to ID Mapping (from salads.ts):
+1. סלט ישראלי קלאסי (id: 1) -> סלטישראליקלאסי.png
+2. סלט עשבי תיבול עם רימון (id: 2) -> סלטעשביתיבולעםרימון.jpg
+3. סלט תפו״א במיונז (id: 3) -> סלטתפו״אבמיונז.jpg
+4. סלט ביצים (id: 4) -> סלטביצים.jpg
+5. כרוב לבן קצוץ (id: 5) -> כרובלבןקצוץ.jpg
+6. כרוב לבן וגזר במיונז (id: 6) -> כרובלבןוגזרבמיונז.png
+7. כרוב סגול במיונז (id: 7) -> כרובסגולבמיונז.jpg
+8. חומוס (id: 8) -> חומוס.jpg
+9. טחינה (id: 9) -> טחינה.jpg
+11. סלט גזר מבושל (id: 11) -> סלטגזרמבושל.jpg
+12. סלט סלק מבושל (id: 12) -> סלטסלקמבושל.jpg
+13. סלט סלק טרי (id: 13) -> סלטסלקטרי.jpg
+14. סלט עגבניות חריף (id: 14) -> סלטעגבניותחריף.jpg
+15. סלט פלפל חריף ירוק (id: 15) -> סלטפלפלחריףירוק.jpg
+16. סלט פלפל אדום על האש (id: 16) -> סלטפלפלאדוםעלהאש.jpg
+17. חציל בלאדי במיונז (id: 17) -> חצילבלאדיבמיונז.png
+18. חציל בלאדי מטוגן (id: 18) -> חצילבלאדימטוגן.jpg
+
